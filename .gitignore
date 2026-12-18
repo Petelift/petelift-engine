@@ -1,0 +1,7 @@
+renders/
+scenes/
+*.blend1
+*.fbx
+*.glb
+.env
+__pycache__/
